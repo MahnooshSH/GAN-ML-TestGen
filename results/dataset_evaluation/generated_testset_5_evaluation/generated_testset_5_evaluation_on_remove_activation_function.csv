@@ -1,0 +1,5 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+0,remove_activation_function_mutated0_MP_0,1,1.917163593693531e-10,2.8478262424468994
+1,remove_activation_function_mutated0_MP_1,1,4.0183696410674565e-10,2.7966854572296143
+5,remove_activation_function_mutated0_MP_5,1,0.00024550118955290996,1.6399286985397339
+7,remove_activation_function_mutated0_MP_7,1,0.0,44.176753997802734

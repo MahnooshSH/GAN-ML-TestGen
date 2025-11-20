@@ -1,0 +1,5 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+32,change_batch_size_mutated0_MP_32,1,4.249896773919148e-28,4.914994716644287
+64,change_batch_size_mutated0_MP_64,1,7.081458292060665e-06,2.0085885524749756
+256,change_batch_size_mutated0_MP_256,0,0.06798114801182671,0.8161911368370056
+512,change_batch_size_mutated0_MP_512,1,1.7294750478674023e-13,3.2951717376708984

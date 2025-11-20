@@ -1,0 +1,10 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+12.5,make_output_classes_overlap_mutated0_MP_12.5,1,0.026378955249737622,0.9928929209709167
+18.75,make_output_classes_overlap_mutated0_MP_18.75,1,0.000978252599745676,1.4742776155471802
+21.88,make_output_classes_overlap_mutated0_MP_21.88,1,5.0583185998175466e-05,1.8123822212219238
+25.0,make_output_classes_overlap_mutated0_MP_25.0,1,0.0008718039410154181,1.4885796308517456
+50.0,make_output_classes_overlap_mutated0_MP_50.0,1,0.0004636377437370515,1.5653834342956543
+87.5,make_output_classes_overlap_mutated0_MP_87.5,1,0.01617545392392507,1.0755112171173096
+93.75,make_output_classes_overlap_mutated0_MP_93.75,1,0.009007176798333686,1.1680231094360352
+96.88,make_output_classes_overlap_mutated0_MP_96.88,1,0.001600299810148596,1.41133713722229
+100.0,make_output_classes_overlap_mutated0_MP_100,1,0.010531149202424088,1.143918514251709

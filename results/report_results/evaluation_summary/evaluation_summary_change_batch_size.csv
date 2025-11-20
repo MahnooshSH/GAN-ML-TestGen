@@ -1,0 +1,5 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+change_batch_size_mutated0_MP_32,32,1,1,1,1,0.003516,2.2e-05,0.0,0.0,1.3053,1.8979,2.3393,2.6622
+change_batch_size_mutated0_MP_64,64,1,1,1,1,0.021912,0.001616,3.1e-05,9e-06,1.0249,1.4101,1.8629,1.987
+change_batch_size_mutated0_MP_256,256,0,1,1,1,0.084327,0.002126,5.1e-05,7e-06,0.7719,1.374,1.8117,2.0076
+change_batch_size_mutated0_MP_512,512,1,1,1,1,2.3e-05,0.0,0.0,0.0,1.8924,2.4395,2.6058,3.1297

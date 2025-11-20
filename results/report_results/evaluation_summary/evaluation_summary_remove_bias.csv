@@ -1,0 +1,5 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+remove_bias_mutated0_MP_0,0,0,1,1,1,0.202155,0.018681,0.010308,6.8e-05,0.5704,1.052,1.1471,1.7805
+remove_bias_mutated0_MP_1,1,0,0,0,1,0.101917,0.959624,0.175327,0.020283,0.7314,0.0228,0.606,1.0379
+remove_bias_mutated0_MP_5,5,0,0,1,1,0.783543,0.125814,0.024637,0.000271,0.1229,0.6847,1.0047,1.6283
+remove_bias_mutated0_MP_7,7,0,0,1,1,0.520857,0.059361,0.038688,0.005589,0.2872,0.8432,0.9245,1.2392

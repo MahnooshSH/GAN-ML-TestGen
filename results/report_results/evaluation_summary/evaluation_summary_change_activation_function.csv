@@ -1,0 +1,12 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+change_activation_function_mutated0_MP_elu,elu,1,1,1,1,3e-06,0.0,0.0,0.0,2.0755,3.6159,3.7764,3.7808
+change_activation_function_mutated0_MP_exponential,exponential,1,1,1,1,0.0,0.0,0.0,0.0,4.0802,5.0067,4.5126,5.176
+change_activation_function_mutated0_MP_hard_sigmoid,hard_sigmoid,1,1,1,1,0.0,0.0,0.0,0.0,5.5582,5.3448,5.5914,5.7355
+change_activation_function_mutated0_MP_linear,linear,1,1,1,1,0.0,0.0,0.0,0.0,2.3182,3.4855,3.8587,4.3754
+change_activation_function_mutated0_MP_relu,relu,0,1,1,1,0.179708,0.018554,0.004224,0.000766,0.5999,1.0531,1.2794,1.5047
+change_activation_function_mutated0_MP_selu,selu,1,1,1,1,0.009434,1.7e-05,2e-06,0.0,1.161,1.9246,2.132,2.5672
+change_activation_function_mutated0_MP_sigmoid,sigmoid,1,1,1,1,0.0,0.0,0.0,0.0,5.1312,5.8697,6.8776,6.7396
+change_activation_function_mutated0_MP_softmax,softmax,1,1,1,1,0.0,0.0,0.0,0.0,5.6832,5.4702,5.6248,5.9561
+change_activation_function_mutated0_MP_softplus,softplus,1,1,1,1,0.0,0.0,0.0,0.0,7.5397,7.4881,7.2276,7.5354
+change_activation_function_mutated0_MP_softsign,softsign,1,1,1,1,0.00015,0.0,0.0,0.0,1.6953,2.5154,2.667,3.1544
+change_activation_function_mutated0_MP_tanh,tanh,1,1,1,1,0.0,0.0,0.0,0.0,2.6211,3.8074,4.0905,4.1277

@@ -1,0 +1,10 @@
+Model Name,Inception Score (IS),Frechet Inception Distance (FID)
+model_G_add_noise_mutated0_MP_40.62,7.3545036,0.083368234
+model_G_change_epochs_mutated0_MP_11,7.4181466,0.0784663
+model_G_change_label_mutated0_MP_6.25,7.504001,0.04249938
+model_G_change_learning_rate_mutated0_MP_False_0.81,7.325428,0.058615245
+model_G_change_optimisation_function_mutated0_MP_adam,7.498157,0.0132420845
+model_G_change_weights_initialisation_mutated0_MP_he_uniform_0,7.5314283,0.038470227
+model_G_delete_training_data_mutated0_MP_6.19,7.4799285,0.029962923
+model_G_make_output_classes_overlap_mutated0_MP_18.75,7.650514,0.0058713513
+model_G_unbalance_train_data_mutated0_MP_18.75,7.343606,0.088238396

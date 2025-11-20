@@ -1,0 +1,19 @@
+Mutation Operator,initial,replaced_5,replaced_10,replaced_15
+add_noise,77,77,77,100
+add_weights_regularisation,100,100,100,100
+change_activation_function,100,100,100,100
+change_batch_size,100,100,100,100
+change_dropout_rate,100,100,100,100
+change_epochs,60,90,100,100
+change_label,45,100,100,100
+change_learning_rate,85,85,100,100
+change_loss_function,100,100,100,100
+change_optimisation_function,50,83,100,100
+change_weights_initialisation,40,100,100,100
+delete_training_data,90,97,97,100
+disable_batching,100,100,100,100
+make_output_classes_overlap,62,100,100,100
+remove_activation_function,100,100,100,100
+remove_bias,0,0,0,0
+remove_validation_set,0,0,0,0
+unbalance_train_data,86,97,100,100

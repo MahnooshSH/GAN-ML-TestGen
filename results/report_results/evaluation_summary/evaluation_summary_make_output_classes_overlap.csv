@@ -1,0 +1,10 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+make_output_classes_overlap_mutated0_MP_12.5,12.5,0,0,1,1,0.96782,0.255035,0.026379,0.001833,0.0181,0.5091,0.9929,1.3934
+make_output_classes_overlap_mutated0_MP_18.75,18.75,0,1,1,1,0.073251,0.005565,0.000978,1.4e-05,0.8011,1.24,1.4743,1.9454
+make_output_classes_overlap_mutated0_MP_21.88,21.88,1,1,1,1,0.002784,0.000894,5.1e-05,4e-06,1.3374,1.4857,1.8124,2.0673
+make_output_classes_overlap_mutated0_MP_25.0,25.0,0,1,1,1,0.090848,0.01888,0.000872,9e-06,0.7564,1.05,1.4886,1.9828
+make_output_classes_overlap_mutated0_MP_50.0,50.0,1,1,1,1,0.025512,0.002908,0.000464,0.0,0.999,1.3316,1.5654,2.3185
+make_output_classes_overlap_mutated0_MP_87.5,87.5,1,1,1,1,0.018182,0.017119,0.016175,0.01564,1.0563,1.0662,1.0755,1.081
+make_output_classes_overlap_mutated0_MP_93.75,93.75,1,1,1,1,0.009582,0.009408,0.009007,0.008776,1.1585,1.1613,1.168,1.172
+make_output_classes_overlap_mutated0_MP_96.88,96.88,1,1,1,1,0.001683,0.001624,0.0016,0.001418,1.4048,1.4095,1.4113,1.427
+make_output_classes_overlap_mutated0_MP_100,100.0,1,1,1,1,0.011233,0.010767,0.010531,0.010182,1.1339,1.1405,1.1439,1.1491

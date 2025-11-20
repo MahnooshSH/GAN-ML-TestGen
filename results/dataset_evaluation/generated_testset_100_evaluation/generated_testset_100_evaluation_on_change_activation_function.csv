@@ -1,0 +1,12 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+elu,change_activation_function_mutated0_MP_elu,1,1.2061545871747751e-16,3.704127073287964
+exponential,change_activation_function_mutated0_MP_exponential,1,8.386908340637026e-43,6.133118629455566
+hard_sigmoid,change_activation_function_mutated0_MP_hard_sigmoid,1,1.7803503493754022e-35,5.559136390686035
+linear,change_activation_function_mutated0_MP_linear,1,4.210405568991753e-23,4.426979064941406
+relu,change_activation_function_mutated0_MP_relu,1,4.096410660643755e-05,1.8343758583068848
+selu,change_activation_function_mutated0_MP_selu,1,1.4540640819819763e-09,2.7053921222686768
+sigmoid,change_activation_function_mutated0_MP_sigmoid,1,9.731220440923922e-40,5.899646759033203
+softmax,change_activation_function_mutated0_MP_softmax,1,7.325516836141056e-50,6.639468669891357
+softplus,change_activation_function_mutated0_MP_softplus,1,6.191722370979422e-61,7.364955425262451
+softsign,change_activation_function_mutated0_MP_softsign,1,2.6148619200083723e-10,2.8264105319976807
+tanh,change_activation_function_mutated0_MP_tanh,1,8.157458311549422e-29,4.981290817260742

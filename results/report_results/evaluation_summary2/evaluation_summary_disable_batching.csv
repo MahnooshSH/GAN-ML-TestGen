@@ -1,0 +1,2 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+disable_batching_mutated0_MP_,_,1,1,1,1,1.2015418041610085e-05,2.3176087681027503e-09,7.262971231196347e-11,2.297286812222828e-13,1.9575557708740237,2.671682357788086,2.913562536239624,3.278168201446533

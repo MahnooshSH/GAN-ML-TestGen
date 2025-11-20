@@ -1,0 +1,2 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+remove_validation_set_mutated0_MP_,_,0,0,0,1,0.669873,0.569136,0.244862,0.045666,0.1906,0.2547,0.52,0.8937

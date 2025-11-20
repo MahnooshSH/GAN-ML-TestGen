@@ -1,0 +1,8 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+change_epochs_mutated0_MP_11,11,0,0,1,1,0.971237,0.098408,0.018963,0.00091,0.0161,0.7391,1.0492,1.4833
+change_epochs_mutated0_MP_10,10,1,1,1,1,0.043511,0.005538,0.000676,1.9e-05,0.9029,1.2406,1.52,1.9119
+change_epochs_mutated0_MP_9,9,0,1,1,1,0.073203,0.003059,0.002459,8.9e-05,0.8012,1.3246,1.3542,1.752
+change_epochs_mutated0_MP_8,8,0,1,1,1,0.275413,0.005195,0.001691,2.3e-05,0.4878,1.25,1.4039,1.8921
+change_epochs_mutated0_MP_7,7,1,1,1,1,1.1e-05,0.0,0.0,0.0,1.9675,2.6083,2.7159,3.6192
+change_epochs_mutated0_MP_6,6,1,1,1,1,0.0,0.0,0.0,0.0,2.73,3.3209,3.3648,3.6273
+change_epochs_mutated0_MP_1,1,1,1,1,1,0.043511,0.005538,0.000676,1.9e-05,0.9029,1.2406,1.52,1.9119

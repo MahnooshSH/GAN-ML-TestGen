@@ -1,0 +1,4 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+add_weights_regularisation_mutated0_MP_l1_0,l1_0,1,1,1,1,0.0,0.0,0.0,0.0,3.983,4.6112,5.0216,5.7831
+add_weights_regularisation_mutated0_MP_l2_0,l2_0,1,1,1,1,0.000181,5e-06,1e-06,0.0,1.6743,2.0457,2.2258,2.4388
+add_weights_regularisation_mutated0_MP_l1_l2,l1_l2,1,1,1,1,0.0,0.0,0.0,0.0,3.2688,4.3385,4.6227,5.1385

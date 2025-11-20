@@ -1,0 +1,7 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+adagrad,change_optimisation_function_mutated0_MP_adagrad,1,3.4911016878536625e-15,3.520512342453003
+adam,change_optimisation_function_mutated0_MP_adam,1,2.8693676194087885e-07,2.2951138019561768
+adamax,change_optimisation_function_mutated0_MP_adamax,1,1.451980973922821e-05,1.9391273260116577
+nadam,change_optimisation_function_mutated0_MP_nadam,1,2.5392215181436905e-17,3.786086320877075
+rmsprop,change_optimisation_function_mutated0_MP_rmsprop,1,1.418035063413109e-20,4.158628940582275
+sgd,change_optimisation_function_mutated0_MP_sgd,1,0.0,19.76158905029297

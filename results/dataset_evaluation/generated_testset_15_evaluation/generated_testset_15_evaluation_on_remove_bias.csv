@@ -1,0 +1,5 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+0,remove_bias_mutated0_MP_0,1,6.847935673205985e-05,1.7805248498916626
+1,remove_bias_mutated0_MP_1,1,0.020283320334507412,1.037866234779358
+5,remove_bias_mutated0_MP_5,1,0.000271183039398082,1.6283268928527832
+7,remove_bias_mutated0_MP_7,1,0.00558929932612625,1.2391630411148071

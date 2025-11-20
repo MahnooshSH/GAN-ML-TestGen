@@ -1,0 +1,15 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+change_loss_function_mutated0_MP_binary_crossentropy,binary_crossentropy,1,1,1,1,0.0,0.0,0.0,0.0,2.6893,3.1167,3.4712,4.2084
+change_loss_function_mutated0_MP_categorical_crossentropy,categorical_crossentropy,0,0,0,1,0.740832,0.160331,0.066855,0.001777,0.148,0.6279,0.8195,1.3975
+change_loss_function_mutated0_MP_categorical_hinge,categorical_hinge,1,1,1,1,0.0,0.0,0.0,0.0,4.3213,5.0818,5.436,5.7946
+change_loss_function_mutated0_MP_hinge,hinge,1,1,1,1,0.0,0.0,0.0,0.0,8.7172,8.6962,9.7963,9.7265
+change_loss_function_mutated0_MP_huber_loss,huber_loss,1,1,1,1,0.0,0.0,0.0,0.0,19.4128,18.6552,18.5066,19.0212
+change_loss_function_mutated0_MP_kullback_leibler_divergence,kullback_leibler_divergence,0,0,0,1,0.973975,0.321597,0.187993,0.008403,0.0146,0.4434,0.5887,1.1787
+change_loss_function_mutated0_MP_logcosh,logcosh,1,1,1,1,0.0,0.0,0.0,0.0,10.6364,11.4797,11.586,11.5667
+change_loss_function_mutated0_MP_mean_absolute_error,mean_absolute_error,1,1,1,1,0.0,0.0,0.0,0.0,14.0738,14.527,14.1519,14.19
+change_loss_function_mutated0_MP_mean_absolute_percentage_error,mean_absolute_percentage_error,1,1,1,1,0.0,0.0,0.0,0.0,3.5093,4.0592,3.9984,4.1386
+change_loss_function_mutated0_MP_mean_squared_error,mean_squared_error,1,1,1,1,0.0,0.0,0.0,0.0,8.4885,8.6509,8.1038,8.7202
+change_loss_function_mutated0_MP_mean_squared_logarithmic_error,mean_squared_logarithmic_error,1,1,1,1,0.0,0.0,0.0,0.0,10.956,10.642,11.2271,11.8535
+change_loss_function_mutated0_MP_poisson,poisson,1,1,1,1,0.0,0.0,0.0,0.0,3.8899,4.5703,5.0703,5.9298
+change_loss_function_mutated0_MP_sparse_categorical_crossentropy,sparse_categorical_crossentropy,1,1,1,1,0.0,0.0,0.0,0.0,13.9169,14.0561,14.017,13.4848
+change_loss_function_mutated0_MP_squared_hinge,squared_hinge,1,1,1,1,0.0,0.0,0.0,0.0,8.0789,8.228,8.2096,9.1569

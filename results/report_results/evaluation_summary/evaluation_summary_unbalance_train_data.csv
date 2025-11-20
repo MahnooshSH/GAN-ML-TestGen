@@ -1,0 +1,25 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+unbalance_train_data_mutated0_MP_6.25,6.25,0,0,1,1,0.169406,0.056235,0.008319,0.000562,0.6145,0.8539,1.18,1.5426
+unbalance_train_data_mutated0_MP_9.38,9.38,0,0,1,1,0.440399,0.053518,0.008277,0.000178,0.345,0.8634,1.1808,1.6763
+unbalance_train_data_mutated0_MP_12.5,12.5,0,1,1,1,0.077853,0.001506,0.000653,2e-05,0.7886,1.4193,1.5244,1.908
+unbalance_train_data_mutated0_MP_18.75,18.75,0,1,1,1,0.074492,0.006485,0.002007,9.5e-05,0.7977,1.2175,1.3814,1.7453
+unbalance_train_data_mutated0_MP_21.88,21.88,1,1,1,1,0.026163,0.000252,8e-06,0.0,0.9945,1.6369,1.9944,2.3556
+unbalance_train_data_mutated0_MP_25.0,25.0,1,1,1,1,0.007398,6e-05,4e-05,0.0,1.1978,1.7938,1.8358,2.4779
+unbalance_train_data_mutated0_MP_31.25,31.25,1,1,1,1,0.000438,5e-06,1e-06,0.0,1.5725,2.0373,2.1748,2.29
+unbalance_train_data_mutated0_MP_34.38,34.38,1,1,1,1,0.002079,0.00022,1.7e-05,0.0,1.3768,1.6526,1.9214,2.4619
+unbalance_train_data_mutated0_MP_37.5,37.5,1,1,1,1,1.2e-05,0.0,0.0,0.0,1.9542,2.501,2.4766,2.6001
+unbalance_train_data_mutated0_MP_43.75,43.75,1,1,1,1,0.00014,2.3e-05,8e-06,1e-06,1.7032,1.8953,1.9952,2.2216
+unbalance_train_data_mutated0_MP_46.88,46.88,1,1,1,1,0.002928,1.4e-05,5e-06,0.0,1.3306,1.9412,2.0373,2.3127
+unbalance_train_data_mutated0_MP_50.0,50.0,1,1,1,1,0.007383,0.000147,0.000141,1.3e-05,1.1981,1.6979,1.7022,1.9516
+unbalance_train_data_mutated0_MP_62.5,62.5,1,1,1,1,2e-06,0.0,0.0,0.0,2.1336,2.4743,2.4033,2.5911
+unbalance_train_data_mutated0_MP_68.75,68.75,1,1,1,1,0.0,0.0,0.0,0.0,3.368,3.3869,3.7055,3.8156
+unbalance_train_data_mutated0_MP_71.88,71.88,1,1,1,1,0.0,0.0,0.0,0.0,4.9915,5.5657,5.5982,5.9951
+unbalance_train_data_mutated0_MP_75.0,75.0,1,1,1,1,0.0,0.0,0.0,0.0,5.1856,5.5258,5.086,4.9216
+unbalance_train_data_mutated0_MP_78.12,78.12,1,1,1,1,0.0,0.0,0.0,0.0,4.7701,4.7288,4.8754,4.9798
+unbalance_train_data_mutated0_MP_81.25,81.25,1,1,1,1,0.0,0.0,0.0,0.0,3.4118,3.6104,3.7753,3.976
+unbalance_train_data_mutated0_MP_84.38,84.38,1,1,1,1,0.0,0.0,0.0,0.0,4.5249,4.548,5.0629,5.1414
+unbalance_train_data_mutated0_MP_87.5,87.5,1,1,1,1,0.0,0.0,0.0,0.0,4.4892,4.6422,4.8387,4.9303
+unbalance_train_data_mutated0_MP_90.62,90.62,1,1,1,1,0.0,0.0,0.0,0.0,9.6262,9.8403,9.602,10.0831
+unbalance_train_data_mutated0_MP_93.75,93.75,1,1,1,1,0.0,0.0,0.0,0.0,6.9761,7.1693,7.4266,7.6876
+unbalance_train_data_mutated0_MP_96.88,96.88,1,1,1,1,0.0,0.0,0.0,0.0,7.048,7.1713,7.245,7.3928
+unbalance_train_data_mutated0_MP_100,100.0,1,1,1,1,0.0,0.0,0.0,0.0,217.026,202.8655,167.3262,176.4527

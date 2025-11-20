@@ -1,0 +1,4 @@
+0,1,2,3,4,5,6,7,8,9,10,11,12,13
+binary_crossentropy,categorical_crossentropy,categorical_hinge,hinge,huber_loss,kullback_leibler_divergence,logcosh,mean_absolute_error,mean_absolute_percentage_error,mean_squared_error,mean_squared_logarithmic_error,poisson,sparse_categorical_crossentropy,squared_hinge
+1,0,1,1,1,0,1,1,1,1,1,1,1,1
+1,0,1,1,1,0,1,1,1,1,1,1,1,1

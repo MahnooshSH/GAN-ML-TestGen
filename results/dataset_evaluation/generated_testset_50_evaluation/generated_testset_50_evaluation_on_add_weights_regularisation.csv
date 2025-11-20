@@ -1,0 +1,4 @@
+Mutation configuration,Mutation Name,is_killed,p_value,effect_size
+l1_0,add_weights_regularisation_mutated0_MP_l1_0,1,7.39111683804739e-47,6.428907871246338
+l2_0,add_weights_regularisation_mutated0_MP_l2_0,1,8.156980476969874e-09,2.578261137008667
+l1_l2,add_weights_regularisation_mutated0_MP_l1_l2,1,5.656682936243455e-25,4.615725040435791

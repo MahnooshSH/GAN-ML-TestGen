@@ -1,0 +1,15 @@
+Mutation Name,Mutation configuration,a is_killed 0,a is_killed 05,a is_killed 10,a is_killed 15,b p_value 0,b p_value 05,b p_value 10,b p_value 15,c effect_size 0,c effect_size 05,c effect_size 10,c effect_size 15
+change_weights_initialisation_mutated0_MP_constant_0,constant_0,1,1,1,1,0.0,0.0,0.0,0.0,2430.9763,2277.0974,2036.4738,2179.9807
+change_weights_initialisation_mutated0_MP_glorot_normal_0,glorot_normal_0,0,1,1,1,0.180575,0.011983,0.015396,0.000273,0.5989,1.1238,1.0835,1.6278
+change_weights_initialisation_mutated0_MP_glorot_uniform_0,glorot_uniform_0,0,1,1,1,0.197536,0.02057,0.002735,0.000661,0.5761,1.0358,1.3397,1.5227
+change_weights_initialisation_mutated0_MP_he_normal_0,he_normal_0,0,1,1,1,0.943628,0.022879,0.002511,3.7e-05,0.0316,1.0176,1.3513,1.8454
+change_weights_initialisation_mutated0_MP_he_uniform_0,he_uniform_0,0,1,1,1,0.636355,0.001583,4.1e-05,0.0,0.2114,1.4128,1.8355,2.4479
+change_weights_initialisation_mutated0_MP_lecun_normal_0,lecun_normal_0,0,1,1,1,0.459325,0.00306,0.000662,2.1e-05,0.3309,1.3246,1.5225,1.9034
+change_weights_initialisation_mutated0_MP_lecun_uniform_0,lecun_uniform_0,0,1,1,1,0.342719,0.00483,6.1e-05,3e-06,0.4244,1.2603,1.7935,2.0829
+change_weights_initialisation_mutated0_MP_ones_0,ones_0,1,1,1,1,0.0,0.0,0.0,0.0,8.9825,9.1901,8.9096,8.9057
+change_weights_initialisation_mutated0_MP_orthogonal_0,orthogonal_0,0,1,1,1,0.788298,0.009631,0.003571,6.1e-05,0.1201,1.1579,1.3029,1.7919
+change_weights_initialisation_mutated0_MP_random_normal_0,random_normal_0,0,0,1,1,0.189184,0.067085,0.00774,0.000434,0.5873,0.819,1.1908,1.5733
+change_weights_initialisation_mutated0_MP_random_uniform_0,random_uniform_0,0,1,1,1,0.088129,0.005501,0.00159,0.000217,0.7626,1.2416,1.4121,1.654
+change_weights_initialisation_mutated0_MP_truncated_normal_0,truncated_normal_0,0,1,1,1,0.116883,0.014106,0.003691,0.000101,0.7013,1.0978,1.2984,1.7383
+change_weights_initialisation_mutated0_MP_zeros_0,zeros_0,1,1,1,1,0.0,0.0,0.0,0.0,2430.9763,2277.0974,2036.4738,2179.9807
+change_weights_initialisation_mutated0_MP_zeros_1,zeros_1,1,1,1,1,0.0,0.0,0.0,0.0,2430.9763,2277.0974,2036.4738,2179.9807

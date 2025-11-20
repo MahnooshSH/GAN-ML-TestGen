@@ -1,0 +1,19 @@
+Mutation Operator,Mutation Score
+add_noise,0.7726545454545454
+add_weights_regularisation,1.0
+change_activation_function,1.0
+change_batch_size,1.0
+change_dropout_rate,1.0
+change_epochs,0.6
+change_label,0.4515895953757226
+change_learning_rate,0.847102342786683
+change_loss_function,1.0
+change_optimisation_function,0.5
+change_weights_initialisation,0.4
+delete_training_data,0.9032325338894682
+disable_batching,1.0
+make_output_classes_overlap,0.6153846153846154
+remove_activation_function,1.0
+remove_bias,0.0
+remove_validation_set,0.0
+unbalance_train_data,0.8620613551092474
